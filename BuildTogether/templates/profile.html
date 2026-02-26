@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h1>{{ profile_user.username }}</h1>
+
+<div class="card">
+<h3>Bio</h3>
+<p>{{ profile.bio }}</p>
+</div>
+
+<div class="card">
+<h3>Skills</h3>
+{% for skill in profile.skills.all %}
+<span>{{ skill.name }}</span>
+{% empty %}
+<p>No skills</p>
+{% endfor %}
+</div>
+
+<div class="card">
+<h3>Projects</h3>
+{% for project in projects %}
+<p>{{ project.title }}</p>
+{% empty %}
+<p>No projects</p>
+{% endfor %}
+</div>
+
+{% endblock %}

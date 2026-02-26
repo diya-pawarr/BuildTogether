@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>BuildTogether</title>
+<style>
+body{background:#0d0d0d;color:white;font-family:Arial}
+.nav{background:#111;padding:15px}
+a{color:#00e5ff;margin-right:15px;text-decoration:none}
+.card{background:#111;padding:20px;margin:20px;border-radius:10px}
+.btn{background:#00e5ff;border:none;padding:10px 15px}
+</style>
+</head>
+<body>
+
+<div class="nav">
+<a href="/">Home</a>
+<a href="/members/">Members</a>
+<a href="/dashboard/">Dashboard</a>
+<a href="/login/">Login</a>
+<a href="/admin/">Admin</a>
+</div>
+
+{% block content %}{% endblock %}
+</body>
+</html>

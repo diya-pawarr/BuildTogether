@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h1>Projects</h1>
+
+{% for project in projects %}
+<div class="card">
+<h2>{{ project.title }}</h2>
+<p>{{ project.description }}</p>
+<p>By {{ project.owner.username }}</p>
+
+<a href="/send-request/{{ project.id }}/">
+<button class="btn">Request to Join</button>
+</a>
+</div>
+{% endfor %}
+
+{% endblock %}
